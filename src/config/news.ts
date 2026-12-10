@@ -16,7 +16,7 @@ export const newsPosts: NewsPost[] = [
     version: '2.1.0.1',
     title: 'DEAPLO Studio branding update',
     summary: 'Tasco now uses the official DEAPLO Studio attribution in the app. This is a branding-only patch with no monitoring, process management, gaming tool, or FPS behavior changes.',
-    publishedLabel: 'Previous release',
+    publishedLabel: 'Current release',
     features: [
       'Updated the Powered by attribution to DEAPLO Studio.',
       'Updated the About section attribution.',
@@ -31,7 +31,7 @@ export const newsPosts: NewsPost[] = [
     version: '2.1.0.0',
     title: 'Startup Manager update',
     summary: 'Manage Windows startup entries with publisher and path details, a simple enable or disable switch, and an undo for the latest change.',
-    publishedLabel: 'Current release',
+    publishedLabel: 'Previous release',
     features: [
       'Review entries from the current-user and all-users Run registry keys and Startup folders.',
       'See the publisher and resolved executable path when available.',
