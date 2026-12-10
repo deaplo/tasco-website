@@ -42,3 +42,9 @@ html,body{overflow-x:clip}
 @media(max-width:760px){.hero:after{right:auto}.gallery-placeholder-art{grid-template-columns:1fr;gap:15px;padding:15px}.gallery-frame{min-height:170px;transform:none}.gallery-frame-body div{height:45px}.gallery-frame-body div:nth-child(2n){height:35px}.gallery-placeholder-copy{max-width:none}.gallery-placeholder-copy .screenshot-symbol{margin-bottom:13px}.gallery-caption{font-size:7px}}
 @media(max-width:420px){.gallery-caption{flex-direction:column;gap:5px}.gallery-placeholder-art{min-height:unset}}
 
+
+.real-dashboard-shell{padding:0;background:#080808}
+.real-dashboard-image{display:block;width:100%;height:auto}
+.product-screenshot-card{margin:0;padding:12px;border:1px solid #2b2c32;border-radius:11px;background:linear-gradient(135deg,#111216,#0d0e11);overflow:hidden}
+.product-screenshot-image{display:block;width:100%;height:auto;border:1px solid #34353b;border-radius:7px}
+.product-screenshot-card .gallery-caption{padding:13px 3px 2px}
