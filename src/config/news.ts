@@ -15,7 +15,23 @@ export type NewsPost = {
 // Add one entry for every shipped Tasco app update. Report only verified features and compatibility.
 export const newsPosts: NewsPost[] = [
   {
-    version: site.version,
+    version: '2.1.0.0',
+    title: 'Startup Manager update',
+    summary: 'Manage Windows startup entries with publisher and path details, a simple enable or disable switch, and an undo for the latest change.',
+    publishedLabel: 'Current release',
+    features: [
+      'Review entries from the current-user and all-users Run registry keys and Startup folders.',
+      'See the publisher and resolved executable path when available.',
+      'Enable or disable an entry while keeping its startup record intact.',
+      'Undo the last change to restore the previous startup setting.',
+    ],
+    games: 'Startup Manager can help manage game launchers and related apps configured to start with Windows. It does not change game performance or FPS compatibility.',
+    apps: 'Review common Windows startup apps, their publisher, and file path. Unresolved publisher or file details may be shown as unknown. All-users changes may require administrator access.',
+    notes: ['Undo restores the most recent startup change made through Tasco.', 'Available for free on Windows; no activation key is required.'],
+    latest: true,
+  },
+  {
+    version: '2.0.0.0',
     title: 'Free Windows release',
     summary: 'Tasco brings system monitoring, process management, gaming tools, and FPS capture with PresentMon together in a free Windows release.',
     publishedLabel: 'Current release',
@@ -28,7 +44,6 @@ export const newsPosts: NewsPost[] = [
     games: 'FPS capture is available for supported game sessions through PresentMon. A verified title-by-title compatibility list has not been published yet, so support can vary by game and setup.',
     apps: 'The process manager helps inspect running Windows applications. Tasco is useful alongside games, browsers, streaming, and creative apps to see system activity; it does not claim app-specific optimization.',
     notes: ['Free to download for Windows.', 'Game compatibility depends on PresentMon support and the individual game configuration.'],
-    latest: true,
   },
 ]
 
