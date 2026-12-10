@@ -34,7 +34,7 @@ export const newsPosts: NewsPost[] = [
     version: '2.0.0.0',
     title: 'Free Windows release',
     summary: 'Tasco brings system monitoring, process management, gaming tools, and FPS capture with PresentMon together in a free Windows release.',
-    publishedLabel: 'Current release',
+    publishedLabel: 'Previous release',
     features: [
       'Monitor CPU, GPU, RAM, VRAM, storage, network, and system information.',
       'Search and inspect running processes in the process manager.',
