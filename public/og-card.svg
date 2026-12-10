@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs><radialGradient id="glow"><stop stop-color="#e11d2e" stop-opacity=".3"/><stop offset="1" stop-color="#08090b" stop-opacity="0"/></radialGradient></defs>
+  <rect width="1200" height="630" fill="#08090b"/><ellipse cx="950" cy="180" rx="460" ry="360" fill="url(#glow)"/>
+  <path d="M90 90h56v18h-19v49h-19v-49H90z" fill="#ed2939"/>
+  <text x="90" y="245" fill="#fff" font-family="Arial,sans-serif" font-size="82" font-weight="700">Your system.</text>
+  <text x="90" y="340" fill="#fff" font-family="Arial,sans-serif" font-size="82" font-weight="700">Under control.</text>
+  <text x="95" y="415" fill="#a1a1aa" font-family="Arial,sans-serif" font-size="26">A lightweight Windows performance utility.</text>
+  <text x="95" y="520" fill="#ed2939" font-family="Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="5">TASCO</text>
+</svg>
+
