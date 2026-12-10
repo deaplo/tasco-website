@@ -3,12 +3,12 @@ export const site = {
   tagline: 'Lightweight. Powerful. Under Control.',
   version: '2.0.0.0',
   platform: 'Windows',
-  status: 'Active Development',
-  license: 'To be defined',
-  downloadUrl: '',
-  releasesUrl: '',
-  repositoryUrl: '',
-  productWebsiteUrl: '',
+  status: 'Free for Windows',
+  license: 'Free',
+  downloadUrl: 'https://github.com/deaplo/tasco-website/releases/download/v2.0.0.0/Tasco-App-v2.0.0.0-Windows-x64.zip',
+  releasesUrl: 'https://github.com/deaplo/tasco-website/releases/latest',
+  repositoryUrl: 'https://github.com/deaplo/tasco-website',
+  productWebsiteUrl: 'https://deaplo.github.io/tasco-website/',
   discordUrl: 'https://discord.gg/juMrAZ3paK',
   personalWebsiteUrl: '',
   studioUrl: '',
@@ -59,6 +59,5 @@ export const demoProcesses = [
 ]
 
 export const releaseNotes = [
-  { version: '2.0.0.0', title: 'Current development build', text: 'Tasco is under active development. Official release notes will appear here when published.' },
+  { version: '2.0.0.0', title: 'Free Windows release', text: 'Tasco is free to download and use. This release combines system monitoring, process management, gaming tools, and FPS capture with PresentMon.' },
 ]
-
