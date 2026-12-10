@@ -1,11 +1,11 @@
 export const site = {
   product: 'Tasco',
   tagline: 'Lightweight. Powerful. Under Control.',
-  version: '2.1.0.0',
+  version: '2.1.0.1',
   platform: 'Windows',
   status: 'Free for Windows',
   license: 'Free',
-  downloadUrl: 'https://github.com/deaplo/tasco-website/releases/download/v2.1.0.0/Tasco-App-v2.1.0.0-Windows-x64.zip',
+  downloadUrl: 'https://github.com/deaplo/tasco-website/releases/download/v2.1.0.1/Tasco-App-v2.1.0.1-Windows-x64.zip',
   releasesUrl: 'https://github.com/deaplo/tasco-website/releases/latest',
   repositoryUrl: 'https://github.com/deaplo/tasco-website',
   productWebsiteUrl: 'https://deaplo.github.io/tasco-website/',
@@ -17,15 +17,15 @@ export const site = {
   creator: {
     name: 'Mostafa Atif Sayed',
     handle: 'DEAPLO',
-    roles: ['CEO — MIM Development', 'Founder — DEAPLO Studio', 'Software Developer', 'Community Manager', 'Technology & Gaming Developer'],
+    roles: ['CEO — MeM Development', 'Founder — DEAPLO Studio', 'Software Developer', 'Community Manager', 'Technology & Gaming Developer'],
     bio: [
       "I'm Mostafa Atif Sayed, known professionally as DEAPLO. I'm a software developer and technology-focused creator working across software development, gaming technologies, AI integration, automation, Discord systems, and community management.",
-      'I am the CEO of MIM Development and the founder of DEAPLO Studio, an independent studio focused on software, gaming technologies, digital tools, communities, and creative projects.',
+      'I am the CEO of MeM Development and the founder of DEAPLO Studio, an independent studio focused on software, gaming technologies, digital tools, communities, and creative projects.',
       'Tasco is one of my software projects, created with a focus on providing gamers, creators, developers, and power users with a modern and practical way to monitor and manage their Windows systems.',
     ],
   },
   studioDescription: 'DEAPLO Studio is an independent development and creative brand focused on software, gaming, technology, content, and digital communities.',
-  developmentDescription: 'MIM Development brings software development and digital tools together with a focus on practical products and communities.',
+  developmentDescription: 'MeM Development brings software development and digital tools together with a focus on practical products and communities.',
   socials: {
     discord: '',
     github: 'https://github.com/deaplo',
@@ -60,6 +60,7 @@ export const demoProcesses = [
 ]
 
 export const releaseNotes = [
+  { version: '2.1.0.1', title: 'DEAPLO Studio branding update', text: 'Aligned the in-app attribution with the official DEAPLO Studio name. No monitoring or FPS behavior changed.' },
   { version: '2.1.0.0', title: 'Startup Manager', text: 'Review Windows startup apps with publisher and resolved path, enable or disable entries, and undo your latest change.' },
   { version: '2.0.0.0', title: 'Free Windows release', text: 'Tasco is free to download and use. This release combines system monitoring, process management, gaming tools, and FPS capture with PresentMon.' },
 ]
