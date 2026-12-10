@@ -13,6 +13,21 @@ export type NewsPost = {
 // Add one entry for every shipped Tasco app update. Report only verified features and compatibility.
 export const newsPosts: NewsPost[] = [
   {
+    version: '2.1.0.1',
+    title: 'DEAPLO Studio branding update',
+    summary: 'Tasco now uses the official DEAPLO Studio attribution in the app. This is a branding-only patch with no monitoring, process management, gaming tool, or FPS behavior changes.',
+    publishedLabel: 'Previous release',
+    features: [
+      'Updated the Powered by attribution to DEAPLO Studio.',
+      'Updated the About section attribution.',
+      'No changes to monitoring, process management, gaming tools, or FPS behavior.',
+    ],
+    games: 'No game compatibility, FPS capture, or game behavior changes are included in this patch.',
+    apps: 'No monitoring or process management functionality changes are included in this patch.',
+    notes: ['Free for Windows x64.', 'Download the ZIP directly from the Tasco release page.'],
+    latest: true,
+  },
+  {
     version: '2.1.0.0',
     title: 'Startup Manager update',
     summary: 'Manage Windows startup entries with publisher and path details, a simple enable or disable switch, and an undo for the latest change.',
@@ -26,7 +41,6 @@ export const newsPosts: NewsPost[] = [
     games: 'Startup Manager can help manage game launchers and related apps configured to start with Windows. It does not change game performance or FPS compatibility.',
     apps: 'Review common Windows startup apps, their publisher, and file path. Unresolved publisher or file details may be shown as unknown. All-users changes may require administrator access.',
     notes: ['Undo restores the most recent startup change made through Tasco.', 'Available for free on Windows; no activation key is required.'],
-    latest: true,
   },
   {
     version: '2.0.0.0',
