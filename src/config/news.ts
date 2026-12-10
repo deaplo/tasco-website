@@ -1,5 +1,3 @@
-import { site } from './site'
-
 export type NewsPost = {
   version: string
   title: string
