@@ -2,6 +2,8 @@ import { useEffect, useMemo, useState } from 'react'
 import type { CSSProperties, FormEvent, ReactNode } from 'react'
 import { demoProcesses, features, releaseNotes, site } from './config/site'
 
+const dashboardScreenshot = new URL('../tasco-dashboard.png', import.meta.url).href
+
 const metrics = {
   CPU: { value: '37%', detail: 'Processor load', points: [31, 37, 32, 44, 39, 47, 41, 38, 51, 42, 45, 37, 48, 41, 54, 46, 50, 39, 45, 37] },
   GPU: { value: '64%', detail: 'Graphics utilization', points: [50, 52, 56, 54, 60, 63, 58, 68, 65, 59, 72, 66, 71, 62, 67, 64, 75, 63, 69, 64] },
@@ -22,6 +24,10 @@ function Arrow({ diagonal = false }: { diagonal?: boolean }) {
 
 function ExternalLink({ href, children, className = '' }: { href: string; children: ReactNode; className?: string }) {
   return <a className={className} href={href} target="_blank" rel="noreferrer">{children}</a>
+}
+
+function RealDashboardScreenshot({ className = '' }: { className?: string }) {
+  return <img className={className} src={dashboardScreenshot} alt="Tasco App real dashboard showing system performance, processes, gaming tools, and device information." />
 }
 
 function MetricDashboard({ onToast, focus = 'all' }: { onToast: (message: string) => void; focus?: 'all' | 'processes' }) {
@@ -143,7 +149,7 @@ function App() {
         </div>
         <div className="hero-product" data-reveal>
           <div className="product-orbit orbit-one"/><div className="product-orbit orbit-two"/>
-          <MetricDashboard onToast={showToast} />
+          <div className="dashboard-shell real-dashboard-shell"><RealDashboardScreenshot className="real-dashboard-image" /></div>
           <div className="hero-float-chip"><span className="float-icon">⌁</span><span><b>Stay in the flow</b><small>See what your system is doing</small></span></div>
         </div>
         <a href="#intro" className="scroll-cue"><span/> Scroll to explore</a>
@@ -190,8 +196,8 @@ function App() {
 
       <section className="showcase-section section-wrap section-space" id="showcase">
         <div className="section-overline" data-reveal>THE TASCO INTERFACE <span>06 / 06</span></div>
-        <div className="section-heading" data-reveal><div><h2>Clarity at a<br/><span>glance.</span></h2></div><p>Explore an illustrative interface preview with sample values. Real product captures will be added when release-ready screenshots are available.</p></div>
-        <div className="screenshot-gallery-placeholder" data-reveal><div className="gallery-placeholder-art" aria-hidden="true"><div className="gallery-frame"><div className="gallery-frame-top"><i/><i/><i/><span>TASCO / CAPTURE 01</span></div><div className="gallery-frame-body"><div/><div/><div/><div/><div/></div><span className="gallery-frame-tag">REAL PRODUCT IMAGE</span></div><div className="gallery-placeholder-copy"><span className="screenshot-symbol">▧</span><span className="eyebrow">REAL SCREENSHOTS</span><h3>Coming soon</h3><p>Release-ready Tasco captures will go here. The preview art is only a placeholder, not an application screenshot.</p></div></div><div className="gallery-caption"><span>01 / REAL PRODUCT CAPTURE</span><span>Waiting for a release-ready screenshot</span></div></div>
+        <div className="section-heading" data-reveal><div><h2>Clarity at a<br/><span>glance.</span></h2></div><p>See the real Tasco App interface as it appears on Windows, with system performance, FPS, processes, and gaming tools in one view.</p></div>
+        <figure className="product-screenshot-card" data-reveal><RealDashboardScreenshot className="product-screenshot-image"/><figcaption className="gallery-caption"><span>01 / TASCO APP DASHBOARD</span><span>Real product screenshot · Windows</span></figcaption></figure>
       </section>
 
       <section className="download-section section-wrap" id="download">
