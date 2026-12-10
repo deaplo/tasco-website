@@ -1,11 +1,11 @@
 export const site = {
   product: 'Tasco',
   tagline: 'Lightweight. Powerful. Under Control.',
-  version: '2.0.0.0',
+  version: '2.1.0.0',
   platform: 'Windows',
   status: 'Free for Windows',
   license: 'Free',
-  downloadUrl: 'https://github.com/deaplo/tasco-website/releases/download/v2.0.0.0/Tasco-App-v2.0.0.0-Windows-x64.zip',
+  downloadUrl: 'https://github.com/deaplo/tasco-website/releases/download/v2.1.0.0/Tasco-App-v2.1.0.0-Windows-x64.zip',
   releasesUrl: 'https://github.com/deaplo/tasco-website/releases/latest',
   repositoryUrl: 'https://github.com/deaplo/tasco-website',
   productWebsiteUrl: 'https://deaplo.github.io/tasco-website/',
@@ -39,6 +39,7 @@ export const site = {
 } as const
 
 export const features = [
+  { icon: '↻', title: 'Startup manager', text: 'Review startup apps, publisher and file path, then enable, disable, or undo your last change.' },
   { icon: '◉', title: 'CPU monitoring', text: 'Track processor usage in real time and understand how workloads move.' },
   { icon: '▧', title: 'GPU monitoring', text: 'Keep an eye on graphics utilization while games and creative apps run.' },
   { icon: '▤', title: 'Memory insights', text: 'See RAM and VRAM usage clearly, with a quick view of system pressure.' },
@@ -59,5 +60,6 @@ export const demoProcesses = [
 ]
 
 export const releaseNotes = [
+  { version: '2.1.0.0', title: 'Startup Manager', text: 'Review Windows startup apps with publisher and resolved path, enable or disable entries, and undo your latest change.' },
   { version: '2.0.0.0', title: 'Free Windows release', text: 'Tasco is free to download and use. This release combines system monitoring, process management, gaming tools, and FPS capture with PresentMon.' },
 ]
