@@ -1,11 +1,11 @@
 export const site = {
   product: 'Tasco',
   tagline: 'Lightweight. Powerful. Under Control.',
-  version: '2.1.0.1',
+  version: '2.1.0.2',
   platform: 'Windows',
   status: 'Free for Windows',
   license: 'Free',
-  downloadUrl: 'https://github.com/deaplo/tasco-website/releases/download/v2.1.0.1/Tasco-App-v2.1.0.1-Windows-x64.zip',
+  downloadUrl: 'https://github.com/deaplo/tasco-website/releases/download/v2.1.0.2/Tasco-App-v2.1.0.2-Windows-x64.zip',
   releasesUrl: 'https://github.com/deaplo/tasco-website/releases/latest',
   repositoryUrl: 'https://github.com/deaplo/tasco-website',
   productWebsiteUrl: 'https://deaplo.github.io/tasco-website/',
@@ -39,7 +39,7 @@ export const site = {
 } as const
 
 export const features = [
-  { icon: '↻', title: 'Startup manager', text: 'Review startup apps, publisher and file path, then enable, disable, or undo your last change.' },
+  { icon: '↻', title: 'Startup manager', text: 'Find Run entries in both registry views, Startup folders, and boot or sign-in scheduled tasks. Review details, change status, and undo your last change.' },
   { icon: '◉', title: 'CPU monitoring', text: 'Track processor usage in real time and understand how workloads move.' },
   { icon: '▧', title: 'GPU monitoring', text: 'Keep an eye on graphics utilization while games and creative apps run.' },
   { icon: '▤', title: 'Memory insights', text: 'See RAM and VRAM usage clearly, with a quick view of system pressure.' },
@@ -60,7 +60,8 @@ export const demoProcesses = [
 ]
 
 export const releaseNotes = [
-  { version: '2.1.0.1', title: 'DEAPLO Studio branding update', text: 'Aligned the in-app attribution with the official DEAPLO Studio name. No monitoring or FPS behavior changed.' },
+  { version: '2.1.0.2', title: 'Expanded Startup Manager', text: 'Scan both 32-bit and 64-bit Run registry views, Startup folders, and boot or sign-in scheduled tasks. Toggle scheduled tasks and undo the last change.' },
+  { version: '2.1.0.1', title: 'Brand identity update', text: 'Updated the in-app Powered by credit and About information to DEAPLO Studio. This is a branding-only update; monitoring and gaming features are unchanged.' },
   { version: '2.1.0.0', title: 'Startup Manager', text: 'Review Windows startup apps with publisher and resolved path, enable or disable entries, and undo your latest change.' },
   { version: '2.0.0.0', title: 'Free Windows release', text: 'Tasco is free to download and use. This release combines system monitoring, process management, gaming tools, and FPS capture with PresentMon.' },
 ]
