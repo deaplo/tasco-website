@@ -1,11 +1,11 @@
 export const site = {
   product: 'Tasco',
   tagline: 'Lightweight. Powerful. Under Control.',
-  version: '2.1.0.2',
+  version: '2.1.0.3',
   platform: 'Windows',
   status: 'Free for Windows',
   license: 'Free',
-  downloadUrl: 'https://github.com/deaplo/tasco-website/releases/download/v2.1.0.2/Tasco-App-v2.1.0.2-Windows-x64.zip',
+  downloadUrl: 'https://github.com/deaplo/tasco-website/releases/download/v2.1.0.3/Tasco-App-v2.1.0.3-Windows-x64.zip',
   releasesUrl: 'https://github.com/deaplo/tasco-website/releases/latest',
   repositoryUrl: 'https://github.com/deaplo/tasco-website',
   productWebsiteUrl: 'https://deaplo.github.io/tasco-website/',
@@ -39,7 +39,7 @@ export const site = {
 } as const
 
 export const features = [
-  { icon: '↻', title: 'Startup manager', text: 'Find Run entries in both registry views, Startup folders, and boot or sign-in scheduled tasks. Review details, change status, and undo your last change.' },
+  { icon: '↻', title: 'Startup manager', text: 'Review app startup entries from both registry views, Startup folders, and registered packaged-app startup tasks. Change status and undo your last change.' },
   { icon: '◉', title: 'CPU monitoring', text: 'Track processor usage in real time and understand how workloads move.' },
   { icon: '▧', title: 'GPU monitoring', text: 'Keep an eye on graphics utilization while games and creative apps run.' },
   { icon: '▤', title: 'Memory insights', text: 'See RAM and VRAM usage clearly, with a quick view of system pressure.' },
@@ -60,6 +60,7 @@ export const demoProcesses = [
 ]
 
 export const releaseNotes = [
+  { version: '2.1.0.3', title: 'App-only Startup Manager', text: 'Removed general background scheduled tasks from the Startup Apps list and added discovery of registered packaged-app startup settings. FPS capture and game compatibility are unchanged.' },
   { version: '2.1.0.2', title: 'Expanded Startup Manager', text: 'Scan both 32-bit and 64-bit Run registry views, Startup folders, and boot or sign-in scheduled tasks. Toggle scheduled tasks and undo the last change.' },
   { version: '2.1.0.1', title: 'Brand identity update', text: 'Updated the in-app Powered by credit and About information to DEAPLO Studio. This is a branding-only update; monitoring and gaming features are unchanged.' },
   { version: '2.1.0.0', title: 'Startup Manager', text: 'Review Windows startup apps with publisher and resolved path, enable or disable entries, and undo your latest change.' },

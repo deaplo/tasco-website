@@ -13,6 +13,21 @@ export type NewsPost = {
 // Add one entry for every shipped Tasco app update. Report only verified features and compatibility.
 export const newsPosts: NewsPost[] = [
   {
+    version: '2.1.0.3',
+    title: 'Startup Manager shows apps, not background tasks',
+    summary: 'The Startup page now focuses on app entries and packaged app startup settings, without listing general scheduled background tasks.',
+    publishedLabel: 'December 14, 2026',
+    features: [
+      'Removed general boot and sign-in scheduled tasks from the Startup Apps list, reducing system and background entries.',
+      'Added discovery for registered packaged-app startup tasks, including compatible apps such as Phone Link.',
+      'Kept Run registry entries and current-user/all-users Startup folders, with publisher, path, enable/disable, and undo support.',
+    ],
+    games: 'This update only changes Startup Manager discovery. FPS capture and game compatibility are unchanged.',
+    apps: 'Startup Manager focuses on application startup entries. Apps need to be registered in a supported Windows startup location to appear; background scheduled tasks are intentionally omitted.',
+    notes: ['Free for Windows x64.', 'Some system-managed app startup settings may be controlled by Windows.', 'Download the ZIP from the official GitHub release.'],
+    latest: true,
+  },
+  {
     version: '2.1.0.2',
     title: 'More complete Windows startup coverage',
     summary: 'Startup Manager now checks additional places Windows applications use to launch when the PC starts or a user signs in.',
@@ -26,7 +41,6 @@ export const newsPosts: NewsPost[] = [
     games: 'This update changes startup discovery and management only. It does not change FPS capture, game compatibility, or game performance.',
     apps: 'More launchers and utilities configured through scheduled tasks or 32-bit Run entries can now appear. Tasco covers common Windows startup locations; packaged-app startup extensions and other specialized mechanisms may use separate Windows controls.',
     notes: ['Free for Windows x64.', 'Changes to protected or all-users entries may require administrator access.', 'Download the ZIP from the official GitHub release.'],
-    latest: true,
   },
   {
     version: '2.1.0.1',
